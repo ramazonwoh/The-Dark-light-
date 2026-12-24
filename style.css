@@ -1149,3 +1149,121 @@ body {
 .subscribe__btn:hover {
   background: #142b4a;
 }
+
+/* Slaydi-11 */
+.footer {
+  background: #1d3a63;
+  color: #ffffff;
+  padding: 60px 0 24px;
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+.footer__inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.footer__col {
+  min-width: 120px;
+}
+
+.footer__col h4 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 0 16px;
+}
+
+.footer__col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer__col li {
+  margin-bottom: 10px;
+  font-size: 12px;
+}
+
+.footer__col li::before {
+  content: "•••";          
+  color: #ffc83d;
+  font-size: 8px;
+  margin-right: 8px;
+  letter-spacing: 1px;
+}
+
+.footer__col a {
+  color: #c9d3e0;
+  text-decoration: none;
+}
+
+.footer__col a:hover {
+  color: #ffc83d;
+}
+.footer__logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.footer__social {
+  display: flex;
+  gap: 8px;
+}
+
+.footer__social a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid #ffc83d;
+  color: #ffffff;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.footer__social a:hover {
+  background: #ffc83d;
+  color: #1d3a63;
+}
+
+.contact {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.contact dt {
+  color: #ffffff;
+  float: left;
+  clear: left;
+  width: 60px;
+}
+
+.contact dd {
+  margin: 0 0 14px 70px;
+  color: #c9d3e0;
+}
+
+.footer__bottom {
+  text-align: center;
+  font-size: 11px;
+  color: #c9d3e0;
+  margin-top: 40px;
+}
+
+.footer__bottom a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+
