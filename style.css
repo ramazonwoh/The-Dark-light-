@@ -233,3 +233,112 @@ body {
     width: 480px;
     height: 620px;
 }
+/* Slaydi-2 */
+.section4 {
+    background-color: #FFFFFF;
+    width: 1200px;
+    margin: 0 auto;
+    padding: 100px 40px;
+}
+
+.box9 {
+    width: 100%;
+    text-align: center;
+}
+
+.title3 {
+    font-family: 'Cardo', serif;
+    color: #1B3764;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.line2 {
+    width: 50px;
+    height: 3px;
+    background-color: #FFCA42;
+    display: inline-block;
+    margin-bottom: 60px;
+}
+.box10 {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    text-align: left;
+}
+
+.card1 {
+    width: 535px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.img2 {
+    width: 240px;
+    height: 320px;
+}
+
+.box11 {
+    width: 265px;
+    flex-shrink: 0;
+}
+
+.title4 {
+    font-family: 'Cardo', serif;
+    color: #1B3764;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.price1 {
+    color: #FFCA42;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.text4 {
+    color: #969AA0;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.item2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.dot2 {
+    width: 14px;
+    height: 14px;
+    background-color: #FFCA42;
+    border-radius: 50%;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.text5 {
+    font-family: 'Cardo', serif;
+    color: #1B3764;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.section5 {
+    background-color: transparent;
+    color: #1B3764;
+    font-family: 'Cardo', serif;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 15px 42px;
+    border: 2px solid #FFCA42;
+    cursor: pointer;
+    white-space: nowrap;
+}
