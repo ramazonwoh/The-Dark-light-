@@ -826,3 +826,156 @@ body {
   color: #888888;
   text-decoration: none;
 }
+
+/* Slaydi-8 */
+
+.reviews {
+  background: #ffffff;
+  padding: 90px 0;
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+.reviews__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 200px;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 24px;
+}
+.reviews__info {
+  width: 260px;
+  flex-shrink: 0;
+}
+
+.reviews__title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: #1d3a63;
+  margin: 0 0 12px;
+}
+
+.reviews__line {
+  display: block;
+  width: 34px;
+  height: 2px;
+  background: #ffc83d;
+  margin-bottom: 24px;
+}
+
+.reviews__text {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #888888;
+  margin: 0 0 28px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.rating__num {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 15px;
+  color: #1d3a63;
+}
+
+.reviews__link {
+  font-size: 13px;
+  color: #1d3a63;
+  text-decoration: none;
+}
+.stars {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.star {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ffc83d;
+}
+.star.half {
+  background: linear-gradient(to right, #ffc83d 50%, #3a5478 50%);
+}
+
+.star.empty {
+  background: #3a5478;
+}
+
+.stars.small {
+  gap: 3px;
+  margin-top: 6px;
+}
+
+.stars.small .star {
+  width: 8px;
+  height: 8px;
+}
+.reviews__cards {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.review-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 310px;
+  height: 310px;
+}
+.review-col--offset {
+  margin-top: 86px;
+}
+
+.review {
+  background: #1d3a63;
+  padding: 22px 20px;
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+.review__head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.review__avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.review__head h4 {
+  margin: 0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 17px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.review__title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 16px;
+  margin: 0 0 10px;
+}
+
+.review__text {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #c9d3e0;
+  margin: 0;
+}
