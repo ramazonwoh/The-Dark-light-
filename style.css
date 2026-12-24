@@ -342,3 +342,143 @@ body {
     cursor: pointer;
     white-space: nowrap;
 }
+
+/* Slaydi-3 */
+
+
+.author {
+  background: #f5f8fc;
+  padding: 80px 0;
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+.author__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 90px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+
+.author__media {
+  position: relative;
+  width: 354px;
+  height: 420px;
+  flex-shrink: 0;
+  margin-right: 290px;
+}
+
+.author__photo {
+  position: relative;      /* аз чаҳорчаи болои он пеш аст */
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;       /* акс кашида намешавад */
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.author__frame {
+  position: absolute;
+  right: -34px;
+  bottom: -34px;
+  width: 100%;
+  height: 100%;
+  border-right: 4px solid #ffc83d;
+  border-bottom: 4px solid #ffc83d;
+  box-sizing: border-box;
+  transform: translate(0, 0);
+  margin-left: 0px;
+}
+
+/* ===== Матн ===== */
+.author__content {
+  width: 380px;
+}
+
+.author__title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 36px;
+  font-weight: 500;
+  color: #1d3a63;
+  margin: 0 0 12px;
+}
+
+.author__line {
+  display: block;
+  width: 34px;
+  height: 2px;
+  background: #ffc83d;
+  margin-bottom: 24px;
+}
+
+.author__text {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #888888;
+  margin: 0 0 32px;
+}
+
+/* ===== Статистика ===== */
+.author__stats {
+  display: flex;
+  margin-bottom: 36px;
+}
+
+.stat {
+  flex: 1;
+  padding-right: 24px;
+  margin-right: 24px;
+  border-right: 1px solid #dde3ea;
+}
+
+.stat:last-child {
+  border-right: none;
+}
+
+.stat__num {
+  display: block;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 34px;
+  color: #1d3a63;
+}
+
+.stat__label {
+  font-size: 12px;
+  color: #888888;
+}
+
+/* ===== Кортчаи муаллиф ===== */
+.author__card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 326px;
+  padding: 14px;
+  background: #1d3a63;
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+.author__qr {
+  width: 88px;
+  height: 88px;
+  background: #ffffff;
+  padding: 6px;
+  box-sizing: border-box;
+}
+
+.author__info h3 {
+  margin: 0 0 8px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 18px;
+  font-weight: 500;
+  color: #ffc83d;
+}
+
+.author__info p {
+  margin: 4px 0;
+  font-size: 13px;
+}
