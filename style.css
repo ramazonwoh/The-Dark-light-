@@ -64,8 +64,11 @@ body {
     justify-content: center;
     text-decoration: none;
     font-size: 14px;
+    border-radius: 2px;
 }
-
+.slink1:hover{
+  background-color: #ded6d6;
+}
 .box3 {
     display: flex;
     align-items: center;
@@ -85,13 +88,17 @@ body {
     font-weight: 400;
     white-space: nowrap;
 }
-
+.link1:hover{
+  color: gray;
+}
 .cart1 {
     color: #FFFFFF;
     font-size: 16px;
     text-decoration: none;
 }
-
+.cart1:hover{
+  color: gray;
+}
 .section1 {
     background-color: #FFCA42;
     color: #1B3764;
@@ -102,8 +109,11 @@ body {
     border: none;
     cursor: pointer;
     white-space: nowrap;
+    border-radius: 3px;
 }
-
+.section1:hover{
+  background-color: #f0b92a;
+}
 .section2 {
     width: 100%;
     padding: 60px 40px 80px 40px;
@@ -174,8 +184,11 @@ body {
     border: none;
     cursor: pointer;
     white-space: nowrap;
+    border-radius: 3px;
 }
-
+.section3:hover{
+  background-color: #f0b92a;
+}
 .link2 {
     font-family: 'Cardo', serif;
     color: #FFFFFF;
@@ -186,7 +199,9 @@ body {
     padding-bottom: 4px;
     white-space: nowrap;
 }
-
+.link2:hover{
+  color: rgb(198, 194, 194);
+}
 .box7 {
     display: flex;
     align-items: flex-start;
@@ -341,8 +356,11 @@ body {
     border: 2px solid #FFCA42;
     cursor: pointer;
     white-space: nowrap;
+    border-radius: 3px;
 }
-
+.section5:hover{
+  background-color: rgb(209, 206, 206);
+}
 /* Slaydi-3 */
 
 
@@ -372,12 +390,13 @@ body {
 }
 
 .author__photo {
-    position: relative;      /* аз чаҳорчаи болои он пеш аст */
+    position: relative;      
     z-index: 1;
     width: 100%;
     height: 100%;
-    object-fit: cover;       /* акс кашида намешавад */
+    object-fit: cover;       
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    border-radius: 5px;
 }
 
 .author__frame {
@@ -392,8 +411,6 @@ body {
     transform: translate(0, 0);
     margin-left: 0px;
 }
-
-/* ===== Матн ===== */
 .author__content {
     width: 380px;
 }
@@ -421,7 +438,7 @@ body {
     margin: 0 0 32px;
 }
 
-/* ===== Статистика ===== */
+
 .author__stats {
     display: flex;
     margin-bottom: 36px;
@@ -450,7 +467,6 @@ body {
     color: #888888;
 }
 
-/* ===== Кортчаи муаллиф ===== */
 .author__card {
     display: flex;
     align-items: center;
@@ -460,6 +476,7 @@ body {
     background: #1d3a63;
     color: #ffffff;
     box-sizing: border-box;
+    border-radius: 3px;
 }
 
 .author__qr {
@@ -468,6 +485,7 @@ body {
     background: #ffffff;
     padding: 6px;
     box-sizing: border-box;
+    border-radius: 1px;
 }
 
 .author__info h3 {
@@ -552,74 +570,75 @@ body {
 
 /* Slaydi-5 */
 .cofee {
-  background: #1d3a63;
-  padding: 80px 0;
-  font-family: "Raleway", Arial, sans-serif;
+    background: #1d3a63;
+    padding: 80px 0;
+    font-family: "Raleway", Arial, sans-serif;
 }
 
 .cofee__inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 100px;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 100px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
 }
 .cofee__content {
-  flex: 1;
-  max-width: 380px;
+    flex: 1;
+    max-width: 380px;
 }
 .cofee__title {
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 38px;
-  font-weight: 500;
-  color: #ffffff;
-  margin: 0 0 12px;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 38px;
+    font-weight: 500;
+    color: #ffffff;
+    margin: 0 0 12px;
 }
 .cofee__line {
-  display: block;
-  width: 34px;
-  height: 2px;
-  background: #ffc83d;
-  margin-bottom: 24px;
+    display: block;
+    width: 34px;
+    height: 2px;
+    background: #ffc83d;
+    margin-bottom: 24px;
 }
 .cofee__text {
-  font-size: 15px;
-  line-height: 1.7;
-  color: #c9d3e0;
-  margin: 0 0 32px;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #c9d3e0;
+    margin: 0 0 32px;
 }
 .cofee__btn {
-  display: inline-block;
-  padding: 14px 34px;
-  border: 1px solid #ffc83d;
-  color: #ffffff;
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 17px;
-  text-decoration: none;
+    display: inline-block;
+    padding: 14px 34px;
+    border: 1px solid #ffc83d;
+    color: #ffffff;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 17px;
+    text-decoration: none;
+    border-radius: 3px;
 }
 .cofee__btn:hover {
-  background: #ffc83d;
-  color: #1d3a63;
+    background: #ffc83d;
+    color: #1d3a63;
 }
 .cofee__media {
-  flex: 1;
-  display: flex;
-  justify-content: flex-end;
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
 }
 .cofee__img {
-  width: 100%;
-  max-width: 420px;
-  height: auto;
-  display: block;
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    display: block;
 }
 
 /* Slaydi-6 */
 .learn {
-  background: #ffffff;
-  padding: 90px 0;
-  font-family: "Raleway", Arial, sans-serif;
+    background: #ffffff;
+    padding: 90px 0;
+    font-family: "Raleway", Arial, sans-serif;
 }
 
 .learn__inner {
@@ -629,18 +648,18 @@ body {
 }
 
 .learn__title {
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 36px;
-  font-weight: 500;
-  color: #1d3a63;
-  margin: 0 0 12px;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 36px;
+    font-weight: 500;
+    color: #1d3a63;
+    margin: 0 0 12px;
 }
 .learn__line {
-  display: block;
-  width: 34px;
-  height: 2px;
-  background: #ffc83d;
-  margin: 0 auto 60px;
+    display: block;
+    width: 34px;
+    height: 2px;
+    background: #ffc83d;
+    margin: 0 auto 60px;
 }
 .learn__body {
     margin: auto;
@@ -651,31 +670,31 @@ body {
     gap: 200px;
 }
 .learn__cards {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
-  width: 460px;
-  flex-shrink: 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    width: 460px;
 }
 .learn__card {
-  background: #eef3fb;
-  padding: 24px 20px;
-  text-align: left;
-  min-height: 110px;
-  box-sizing: border-box;
+    background: #eef3fb;
+    padding: 24px 20px;
+    text-align: left;
+    min-height: 110px;
+    box-sizing: border-box;
+    border-radius: 4px;
 }
 .learn__num {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  background: #ffc83d;
-  color: #1d3a63;
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 13px;
-  margin-bottom: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #ffc83d;
+    color: #1d3a63;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 13px;
+    margin-bottom: 14px;
 }
 .learn__card p {
   margin: 0;
@@ -718,6 +737,7 @@ body {
   background: #f5f8fc;
   padding: 90px 0;
   font-family: "Raleway", Arial, sans-serif;
+  
 }
 
 .chapters__inner {
@@ -753,6 +773,7 @@ body {
   padding: 28px 24px;
   text-align: left;
   box-sizing: border-box;
+  border-radius: 4px;
 }
 
 .chapter h3 {
@@ -805,6 +826,7 @@ body {
   font-family: "Cormorant Garamond", Georgia, serif;
   font-size: 16px;
   text-decoration: none;
+  border-radius: 4px;
 }
 
 .chapters__btn:hover {
@@ -942,6 +964,7 @@ body {
   padding: 22px 20px;
   color: #ffffff;
   box-sizing: border-box;
+  border-radius: 4px;
 }
 
 .review__head {
@@ -1071,7 +1094,9 @@ body {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
-
+.article-card__more:hover{
+  color: rgb(1, 203, 239);
+}
 .article-card__date {
   font-size: 12px;
   color: #1d3a63;
@@ -1092,6 +1117,7 @@ body {
   background: #ffc83d;
   text-align: center;
   box-sizing: border-box;
+  border-radius: 4px;
 }
 
 .subscribe__box h2 {
@@ -1134,6 +1160,7 @@ body {
   font-size: 14px;
   outline: none;
   box-sizing: border-box;
+  border-radius: 4px 0 0 4px ;
 }
 
 .subscribe__btn {
@@ -1144,6 +1171,7 @@ body {
   color: #ffffff;
   font-size: 13px;
   cursor: pointer;
+  border-radius: 0 4px 4px 0;
 }
 
 .subscribe__btn:hover {
